@@ -1,0 +1,2 @@
+C:/Users/Admin/StudioProjects/Frelance/my_car/android/app/.cxx/Debug/672k1k4v/x86/CMakeFiles/edit_cache.dir
+C:/Users/Admin/StudioProjects/Frelance/my_car/android/app/.cxx/Debug/672k1k4v/x86/CMakeFiles/rebuild_cache.dir

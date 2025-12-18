@@ -1,0 +1,2 @@
+C:/Users/Admin/StudioProjects/my_car/my_car/android/app/.cxx/Debug/g5p3bp51/x86/CMakeFiles/edit_cache.dir
+C:/Users/Admin/StudioProjects/my_car/my_car/android/app/.cxx/Debug/g5p3bp51/x86/CMakeFiles/rebuild_cache.dir
